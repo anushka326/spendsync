@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Create Family</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h2>Create Family</h2>
+
+<input type="text" id="family_name" placeholder="Family Name">
+
+<input type="email" id="admin_email" placeholder="Admin Email">
+
+<select id="member_count" onchange="generateMembers()">
+<option value="1">1 Member</option>
+<option value="2">2 Members</option>
+<option value="3">3 Members</option>
+<option value="4">4 Members</option>
+</select>
+
+<div id="members"></div>
+
+<button onclick="createFamily()">Create Family</button>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

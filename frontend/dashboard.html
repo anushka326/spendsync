@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Family Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h2>Upload Receipt</h2>
+
+<textarea id="ocr_text" rows="10" cols="50"
+placeholder="Paste OCR Text"></textarea>
+
+<br><br>
+
+<button onclick="uploadReceipt()">Upload Receipt</button>
+
+<h3>Expenses</h3>
+
+<table border="1">
+
+<thead>
+<tr>
+<th>Item</th>
+<th>Category</th>
+<th>Member</th>
+<th>Price</th>
+<th>Date</th>
+<th>Time</th>
+</tr>
+</thead>
+
+<tbody id="expenseTable"></tbody>
+
+</table>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
