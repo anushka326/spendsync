@@ -44,3 +44,13 @@ List any external libraries, APIs, or datasets used here.
 > *"The world is not enough — but it is such a perfect place to start."* — James Bond
 >
 > All the best to every team. Build something great. 🚀
+
+---
+
+## Project attribution
+
+[![Maintainer](https://img.shields.io/badge/Maintainer-Anushka%20Pise-blue)](https://github.com/anushka326)
+
+The original **CodeCrew** team credits above are preserved. See [copyright and attribution](COPYRIGHT.md) for recorded contributor credits.
+
+Canonical repository: [anushka326/spendsync](https://github.com/anushka326/spendsync). See [copyright and attribution](COPYRIGHT.md) for ownership scope and contributor credits.
